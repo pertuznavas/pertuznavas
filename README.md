@@ -1,30 +1,43 @@
 ### Hi, I'm Osnaider 👋
 
-**Software Engineer · .NET & C# · Technical Lead** — Barranquilla, Colombia · Open to remote opportunities
+**Senior .NET Software Engineer · C# & Azure · Technical Lead** — Barranquilla, Colombia · Open to remote opportunities
 
-I build scalable backend systems with C#, .NET and Azure, lead engineering teams, and use AI-assisted development to ship faster without lowering the bar.
+I design, build and scale backend systems and APIs with C#, ASP.NET Core, .NET 10/.NET 8 and Azure. I've led backend squads of up to 10 engineers, and I care about clean architecture, fast feedback loops and tooling that makes the right thing the easy thing.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pertuznavas.github.io-2563eb?style=flat-square)](https://pertuznavas.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Osnaider%20Pertuz-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osnaider-pertuz-navas-303530235/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-osnaider--pertuz-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osnaider-pertuz)
 [![Email](https://img.shields.io/badge/Email-osnaiderpertuz%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:osnaiderpertuz@gmail.com)
+[![CV](https://img.shields.io/badge/CV-PDF%20(EN)-334155?style=flat-square)](https://pertuznavas.github.io/assets/cv/Osnaider_Pertuz_CV_EN.pdf)
+[![CV ES](https://img.shields.io/badge/CV-PDF%20(ES)-334155?style=flat-square)](https://pertuznavas.github.io/assets/cv/Osnaider_Pertuz_CV_ES.pdf)
+
+---
+
+#### 🚀 What I build on my own time
+
+| Project | What it shows |
+|---|---|
+| **CodeAnalyzer** | Compile-time static analysis: Roslyn analyzers and code fixes that turn backend conventions (naming, DTO immutability, `DateTimeOffset`, structured logging) into build diagnostics with one-click IDE fixes. Unit-tested and packaged as NuGet via GitHub Actions. |
+| **FastMapper** | Zero-reflection runtime mapping: each type pair is compiled once into a cached delegate via Expression Trees, with attribute-based configuration, mapping profiles and DI integration. |
+| **SGC Dashboard** | ISO 9001 KPI platform: ASP.NET Core API with a feature-based architecture, EF Core on PostgreSQL/SQLite, Docker and a React front end. |
+
+<sub>These repositories are private for now. I'm happy to walk through the code in an interview.</sub>
 
 ---
 
 #### 💼 Experience
 
-**Technical Lead · Ombia** — *Feb 2025 – Sep 2026*  
+**Technical Lead / Senior .NET Engineer · Ombia** — *Feb 2025 – Sep 2026*  
 Joined as a .NET Developer and was promoted to Technical Lead within the first month.
-- Led backend teams of up to 10 developers delivering scalable REST APIs and integration services.
-- Designed and maintained architectures with .NET 8 and EF Core on SQL Server.
-- Deployed and managed services on Azure App Services, Azure SQL and Azure API Management.
-- Ran code reviews, defined best practices and enforced clean architecture.
-- Brought AI-assisted tools (Claude Code, Codex) into the team workflow.
+- Led backend squads of up to 10 engineers delivering high-availability REST APIs and third-party integrations with .NET 10, .NET 8 and EF Core.
+- Architected and deployed services on Azure App Services, Azure SQL and Azure API Management (security, routing and rate limiting).
+- Established Clean Architecture guidelines, code review standards and unit testing practices.
+- Brought AI-assisted development (Claude Code, Codex) into the team workflow.
 
-**Engineer & Development Analyst · Redsis** — *Jul 2019 – Feb 2025*
-- Built POS desktop applications (.NET Framework, C#, WPF) and REST APIs for data sync across distributed systems.
-- Integrated hardware: barcode scanners, cameras and industrial scales.
-- Worked with SQL Server and PostgreSQL using Dapper, including queries and stored procedures.
-- Created cross-platform mobile apps with Xamarin and took part in migrating legacy apps toward Avalonia UI.
+**Software Engineer & Development Analyst · Redsis** — *Jul 2019 – Feb 2025*
+- Built mission-critical POS desktop applications (C#, .NET Framework, WPF) and distributed ASP.NET REST APIs for transactional data sync.
+- Integrated hardware peripherals: barcode scanners, industrial scales and cameras.
+- Optimized SQL Server and PostgreSQL queries and stored procedures with Dapper.
+- Built cross-platform mobile apps with Xamarin and helped migrate legacy modules toward Avalonia UI and modern .NET.
 
 ---
 
@@ -32,15 +45,11 @@ Joined as a .NET Developer and was promoted to Technical Lead within the first m
 
 | Area | Tools |
 |---|---|
-| **Backend** | C#, .NET 10, .NET 8, ASP.NET Core, REST APIs, Microservices, NestJS |
-| **Data** | SQL Server, PostgreSQL, SQLite, EF Core, Dapper, Stored Procedures |
-| **Cloud & DevOps** | Azure App Services, Azure SQL, API Management, Docker, CI/CD, GitHub Actions |
+| **Backend** | C#, .NET 10, .NET 8, .NET Core, .NET Framework, ASP.NET Core, Web API, REST APIs, Microservices |
+| **Data** | SQL Server, Azure SQL, PostgreSQL, SQLite, EF Core, Dapper, Stored Procedures |
+| **Cloud & DevOps** | Azure App Services, API Management, Docker, CI/CD, GitHub Actions |
+| **Practices** | Clean Architecture, SOLID, Design Patterns, Unit Testing (xUnit/NUnit), Roslyn Analyzers, Agile/Scrum |
+| **Desktop & frontend** | WPF, Avalonia UI, Xamarin, Angular, React, Razor Pages |
 | **AI tools** | Claude Code, Codex |
-| **Practices** | Clean Architecture, SOLID, Design Patterns, Unit Testing, Roslyn Analyzers, Agile/Scrum |
-| **Desktop & frontend** | WPF, Avalonia UI, Xamarin, Angular, React |
 
----
-
-#### 🔒 About my repositories
-
-Most of my work lives in private company codebases and private personal repositories, such as Roslyn analyzers that enforce backend conventions, an expression-tree object mapper and a full-stack ISO 9001 KPI dashboard. I'm happy to walk through the code in an interview. See more on my **[portfolio](https://pertuznavas.github.io)**.
+🌐 Spanish (native) · English (B2, professional working proficiency)
